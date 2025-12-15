@@ -11,7 +11,7 @@ publish = false
 
 [dependencies]
 eframe = { version = "0.32.1", features = ["persistence"] }
-egui = "0.32.1"
+egui = "0.33.3"
 openssl = { version = "0.10.73", features = ["vendored"] }
 serde = "1.0.219"
 derive_more = { version = "2.0.1", features = ["from", "display", "error"] }
